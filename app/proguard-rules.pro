@@ -1,0 +1,1 @@
+# Ultra Ludo Proguard Rules
